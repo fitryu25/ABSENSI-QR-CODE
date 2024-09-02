@@ -7,12 +7,6 @@
       background-color: rgb(186, 124, 222);
    }
 
-   .progress-guru {
-      height: 5px;
-      border-radius: 0px;
-      background-color: rgb(58, 192, 85);
-   }
-
    .my-progress-bar {
       height: 5px;
       border-radius: 0px;

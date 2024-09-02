@@ -1,4 +1,7 @@
  <?= $this->extend('templates/starting_page_layout'); ?>
+ <?= $this->section('title') ?>
+Absensi Siswa Menggunakan QR Code
+<?= $this->endSection() ?>
 
  <?= $this->section('navaction') ?>
  <a href="<?= base_url('/admin'); ?> " class="btn btn-primary pull-right pl-3">

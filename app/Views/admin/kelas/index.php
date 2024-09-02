@@ -81,7 +81,7 @@
                 </div>
               </div>
               <div id="dataJurusan">
-                <p class="text-center mt-3">Daftar jurusan muncul disini</p>
+                <p class="text-center mt-3">Daftar Bagian muncul disini</p>
               </div>
             </div>
           </div>

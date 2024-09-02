@@ -52,7 +52,7 @@ class JurusanController extends ResourceController
     {
         $data = [
             'ctx' => 'kelas',
-            'title' => 'Tambah Data Jurusan',
+            'title' => 'Tambah Data Bagian',
         ];
         return view('/admin/jurusan/create', $data);
     }
@@ -114,7 +114,7 @@ class JurusanController extends ResourceController
         $data = [
             'ctx' => 'kelas',
             'data' => $jurusan,
-            'title' => 'Edit Jurusan',
+            'title' => 'Edit Bagian',
         ];
         return view('/admin/jurusan/edit', $data);
     }

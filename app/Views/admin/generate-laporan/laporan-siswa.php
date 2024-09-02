@@ -3,11 +3,11 @@
 <?= $this->section('content') ?>
 <table>
    <tr>
-      <td><img src="<?= base_url('public/assets/img/logo_sekolah.jpg'); ?>" width="100px" height="100px"></img></td>
+      <td><img src="<?= base_url('public/assets/img/smp.png'); ?>" width="100px" height="100px"></img></td>
       <td width="100%">
          <h2 align="center">DAFTAR HADIR SISWA</h2>
          <h4 align="center"> SMPN 4 BINTAN TIMUR </h4>
-         <h4 align="center">TAHUN PELAJARAN 2022/2023</h4>
+         <h4 align="center">TAHUN PELAJARAN 2024/2025</h4>
       </td>
       <td>
          <div style="width:100px"></div>

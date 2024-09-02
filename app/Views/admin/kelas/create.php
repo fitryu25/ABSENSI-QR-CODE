@@ -36,7 +36,7 @@
                 <div class="col-12">
                   <label for="idJurusan">Bagian</label>
                   <select class="custom-select <?= $validation->getError('idJurusan') ? 'is-invalid' : ''; ?>" id="idJurusan" name="idJurusan">
-                    <option value="">--Pilih jurusan--</option>
+                    <option value="">--Pilih Bagian--</option>
                     <?php foreach ($jurusan as $value) : ?>
                       <option value="<?= $value['id']; ?>" <?= old('idJurusan') ?? $oldInput['idJurusan'] ?? '' == $value['id'] ? 'selected' : ''; ?>>
                         <?= $value['jurusan']; ?>

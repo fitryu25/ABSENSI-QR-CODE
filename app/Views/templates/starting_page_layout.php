@@ -58,7 +58,7 @@
       <div class="container-fluid">
          <div class="navbar-wrapper row w-100">
             <div class="col-6">
-               <p class="navbar-brand"><b><?= $title ?? 'Login'; ?></b></p>
+            <p class="navbar-brand"><b><?= $this->renderSection('title') ?></b></p>
             </div>
             <div class="col-6 d-flex justify-content-end">
                <?= $this->renderSection('navaction') ?>
