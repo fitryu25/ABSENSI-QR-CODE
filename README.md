@@ -159,4 +159,5 @@ Kami menerima kontribusi dari komunitas terbuka untuk meningkatkan aplikasi ini.
 - [@ikhsan3adi](https://www.github.com/ikhsan3adi)
 #   W E B S I T E - A B S E N S I 
  
+ #   A B S E N S I - Q R - C O D E  
  
